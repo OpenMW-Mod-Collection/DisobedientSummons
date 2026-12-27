@@ -16,7 +16,7 @@ And yes, it affects enemies too >:)
 
 - [Follower Detection Util](https://www.nexusmods.com/morrowind/mods/58053) version 3.1 or newer - load before this mod
 
-There is also an optional integration with [BFF 3.0+](https://www.nexusmods.com/morrowind/mods/59384) that displays summon's disobedience status their widget's tooltip. Load order doesn't matter
+There is also an optional integration with [BFF 3.0+](https://www.nexusmods.com/morrowind/mods/59384) that displays summon's disobedience status their widget's tooltip. Load order doesn't matter.
 
 ## Compatibility
 
