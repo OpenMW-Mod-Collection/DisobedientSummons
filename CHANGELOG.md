@@ -2,7 +2,7 @@
 
 ## 2.0
 
-- Medium size code rewrite
+- Medium-sized code rewrite
 - Mod now requires Follower Detection Util 3.1 or newer!!!
 - Added FDU-based summon checks. Now supports summons from Tamriel_Data too
 - Improved performance even further
