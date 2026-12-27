@@ -4,8 +4,6 @@ You're not my mom!
 
 _For MWSE alternative check [Disobedient Summons - MWSE](https://www.nexusmods.com/morrowind/mods/51483) by Spammer._
 
-## Features
-
 Any summon now has a chance to spawn as **disobedient**. If they sense anyone more powerful than their summoner nearby, they won't think long before switching sides given the opportunity.
 
 Chance for summon to spawn disobedient:
