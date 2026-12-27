@@ -14,16 +14,17 @@ Chance for summon to spawn disobedient:
 
 And yes, it affects enemies too >:)
 
+## Requirements
+
+- [Follower Detection Util](https://www.nexusmods.com/morrowind/mods/58053) version 3.1 or newer - load before this mod
+
+There is also an optional integration with [BFF 3.0+](https://www.nexusmods.com/morrowind/mods/59384) that displays summon's disobedience status their widget's tooltip. Load order doesn't matter
+
 ## Compatibility
 
 Safe to install, update, or delete mid-playthrough.
 
 Compatible with any mods.
-
-## Recommended Mods
-
-- [Attend Me](https://www.nexusmods.com/morrowind/mods/51232) by urm
-- [Friendlier Fire](https://www.nexusmods.com/morrowind/mods/57975) by me
 
 ## Credits
 

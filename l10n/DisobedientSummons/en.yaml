@@ -29,3 +29,5 @@ maxDistance_desc: >
 enableMessages_name: Enable Messages
 
 msg_disobeyed: Seems like {summon} disobeyed and started following {master}!
+
+tooltip_disobedient: Disobedient

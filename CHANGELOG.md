@@ -1,5 +1,13 @@
 # Disobedient Summons (OpenMW)
 
+## 2.0
+
+- Medium size code rewrite
+- Mod now requires Follower Detection Util 3.1 or newer!!!
+- Added FDU-based summon checks. Now supports summons from Tamriel_Data too
+- Improved performance even further
+- Added optional Best Friends Forever 3.0 interop - disobedient summons will have a unique "Disobedient" field in their HUD tooltips
+
 ## 1.2.2
 
 - Fixed summons being able to follow dead actors
